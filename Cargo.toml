@@ -1,0 +1,6 @@
+[workspace]
+resolver = "3"
+members = ["backend", "indexer", "mpc", "store"]
+
+[workspace.dependencies]
+# You can define common dependencies here if needed
